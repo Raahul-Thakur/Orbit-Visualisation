@@ -1,0 +1,6 @@
+numpy
+astropy
+poliastro
+sgp4
+plotly
+streamlit
